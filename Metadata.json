@@ -1,0 +1,15 @@
+{
+  "name": "IRAN",
+  "symbol": "IRAN",
+  "description": "The strongest meme on Solana.",
+  "image": "https://raw.githubusercontent.com/iamkiran96/Iran/refs/heads/main/unnamed%20(10).jpg",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/iamkiran96/Iran/refs/heads/main/unnamed%20(10).jpg",
+        "type": "image/png"
+      }
+    ]
+  }
+}
